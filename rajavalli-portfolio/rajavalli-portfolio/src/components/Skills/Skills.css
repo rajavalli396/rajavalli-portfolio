@@ -1,0 +1,53 @@
+.skills-viewport {
+  padding: 80px 5%;
+}
+
+.skills-bounding-box {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.skills-masonry {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 2rem;
+}
+
+.skills-card-glass {
+  padding: 2.2rem;
+  border-radius: 16px;
+}
+
+.skills-card-glass:hover {
+  transform: translateY(-5px);
+  border-color: var(--accent-neon);
+}
+
+.skills-group-header {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--accent-neon);
+  margin-bottom: 1.5rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.skills-pill-cloud {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.skill-item-pill {
+  background: var(--glass-border);
+  padding: 0.5rem 1rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  border-radius: 8px;
+  color: var(--text-primary);
+  transition: background var(--speed);
+}
+
+.skills-card-glass:hover .skill-item-pill {
+  background: rgba(255, 255, 255, 0.12);
+}

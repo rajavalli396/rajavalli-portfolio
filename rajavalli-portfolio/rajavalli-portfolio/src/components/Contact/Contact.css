@@ -1,0 +1,113 @@
+.contact-viewport {
+  padding: 80px 5% 40px 5%;
+}
+
+.contact-box-glass {
+  max-width: 850px;
+  margin: 0 auto;
+  border-radius: 24px;
+  padding: 4rem 3.5rem 2rem 3.5rem;
+}
+
+.contact-title-header {
+  font-size: 1.8rem;
+  font-weight: 800;
+  text-align: center;
+  margin-bottom: 2.5rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.contact-info-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+}
+
+.contact-info-pill {
+  background: var(--glass-border);
+  padding: 1.2rem;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.info-label {
+  display: block;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  font-weight: 700;
+  color: var(--text-secondary);
+  margin-bottom: 0.2rem;
+}
+
+.info-text {
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.contact-actual-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin-bottom: 4rem;
+}
+
+.form-input-pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+.contact-actual-form input, .contact-actual-form textarea {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--glass-border);
+  padding: 1.1rem;
+  border-radius: 10px;
+  color: var(--text-primary);
+  font-size: 0.95rem;
+  outline: none;
+  transition: all var(--speed);
+}
+
+[data-theme="light"] .contact-actual-form input, 
+[data-theme="light"] .contact-actual-form textarea {
+  background: rgba(0, 0, 0, 0.02);
+}
+
+.contact-actual-form input:focus, .contact-actual-form textarea:focus {
+  border-color: var(--accent-neon);
+  box-shadow: 0 0 15px rgba(167, 139, 250, 0.2);
+  background: var(--glass-bg);
+}
+
+.form-submit-action {
+  background: var(--accent-neon);
+  color: #161233;
+  border: none;
+  padding: 1.1rem;
+  font-weight: 700;
+  border-radius: 10px;
+  cursor: pointer;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  letter-spacing: 0.5px;
+  transition: transform var(--speed);
+}
+
+.form-submit-action:hover {
+  transform: scale(1.01);
+}
+
+.embedded-footer {
+  border-top: 1px solid var(--glass-border);
+  padding-top: 2rem;
+  text-align: center;
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  opacity: 0.7;
+}
+
+@media (max-width: 650px) {
+  .contact-info-grid, .form-input-pair { grid-template-columns: 1fr; }
+}

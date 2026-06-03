@@ -1,0 +1,95 @@
+:root {
+  /* Dark Theme: Premium Deep Indigo Canvas with Purple Aura Radiance */
+  --bg-canvas: #161233;
+  --bg-gradient: radial-gradient(circle at 80% 50%, #8b5cf6 0%, #4c1d95 30%, #161233 70%);
+  --text-primary: #ffffff;
+  --text-secondary: #c4b5fd;
+  --accent-neon: #a78bfa; 
+  --glass-bg: rgba(26, 21, 56, 0.45);
+  --glass-border: rgba(255, 255, 255, 0.08);
+  --glass-shadow: rgba(15, 10, 36, 0.5);
+  --aura-glow: 0 8px 32px 0 rgba(139, 92, 246, 0.25);
+  --speed: 0.4s;
+}
+
+[data-theme="light"] {
+  /* Light Theme: Holographic Fluid Warm Sunset & Soft Lavender */
+  --bg-canvas: #f5f3ff;
+  --bg-gradient: linear-gradient(135deg, #e0e7ff 0%, #fae8ff 50%, #f5f3ff 100%);
+  --text-primary: #1e1b4b;
+  --text-secondary: #4c1d95;
+  --accent-neon: #7c3aed;
+  --glass-bg: rgba(255, 255, 255, 0.5);
+  --glass-border: rgba(124, 58, 237, 0.12);
+  --glass-shadow: rgba(76, 29, 149, 0.08);
+  --aura-glow: 0 8px 32px 0 rgba(124, 58, 237, 0.1);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg-canvas);
+  background-image: var(--bg-gradient);
+  background-attachment: fixed;
+  background-size: cover;
+  color: var(--text-primary);
+  transition: background var(--speed), color var(--speed);
+  overflow-x: hidden;
+}
+
+/* Base Glassmorphic Utility Style */
+.glass-panel {
+  background: var(--glass-bg);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--glass-shadow);
+  box-shadow: var(--aura-glow);
+  transition: transform var(--speed) cubic-bezier(0.175, 0.885, 0.32, 1.275),
+              border-color var(--speed),
+              box-shadow var(--speed);
+}
+
+/* Animations */
+@keyframes auroraFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+    filter: blur(5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+    filter: blur(0px);
+  }
+}
+
+.reveal-frame {
+  animation: auroraFadeIn 1s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+}
+
+.section-title {
+  font-size: 2.2rem;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  margin-bottom: 3rem;
+  position: relative;
+  display: inline-block;
+}
+
+.section-title::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 40px;
+  height: 4px;
+  background: var(--accent-neon);
+  border-radius: 2px;
+}

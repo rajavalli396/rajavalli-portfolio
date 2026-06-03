@@ -1,0 +1,71 @@
+.exp-viewport {
+  padding: 80px 5%;
+}
+
+.exp-bounding-box {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.exp-vertical-stream {
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+
+.exp-stream-card {
+  padding: 2.5rem;
+  border-radius: 20px;
+}
+
+.exp-stream-card:hover {
+  transform: scale(1.01);
+  border-color: var(--accent-neon);
+}
+
+.exp-stream-hdr {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1.5rem;
+  border-bottom: 1px solid var(--glass-border);
+  padding-bottom: 1.2rem;
+  margin-bottom: 1.5rem;
+}
+
+.exp-company-title {
+  font-size: 1.4rem;
+  font-weight: 800;
+}
+
+.exp-role-subtitle {
+  font-size: 0.98rem;
+  font-weight: 600;
+  color: var(--accent-neon);
+  margin-top: 0.2rem;
+}
+
+.exp-stream-date {
+  font-size: 0.8rem;
+  font-weight: 700;
+  background: var(--glass-border);
+  padding: 0.4rem 1rem;
+  border-radius: 8px;
+}
+
+.exp-stream-body {
+  padding-left: 1.2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.exp-stream-body li {
+  font-size: 0.98rem;
+  line-height: 1.6;
+  color: var(--text-secondary);
+}
+
+@media (max-width: 768px) {
+  .exp-stream-hdr { flex-direction: column; gap: 0.8rem; }
+}

@@ -1,0 +1,106 @@
+.edu-viewport {
+  padding: 80px 5%;
+}
+
+.edu-bounding-box {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.edu-split-panel-layout {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 2.5rem;
+}
+
+.edu-main-glass-card, .edu-certs-glass-card {
+  padding: 3rem;
+  border-radius: 20px;
+}
+
+.edu-main-glass-card:hover, .edu-certs-glass-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--accent-neon);
+}
+
+.edu-timeline-badge {
+  background: var(--accent-neon);
+  color: #161233;
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 0.3rem 0.8rem;
+  border-radius: 6px;
+  display: inline-block;
+  margin-bottom: 1.2rem;
+}
+
+.edu-degree-heading {
+  font-size: 1.6rem;
+  font-weight: 800;
+  line-height: 1.3;
+}
+
+.edu-inst-heading {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-top: 0.3rem;
+}
+
+.edu-location-context {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  opacity: 0.8;
+}
+
+.edu-score-callout {
+  margin-top: 2rem;
+  background: var(--glass-border);
+  padding: 1rem 1.5rem;
+  border-radius: 12px;
+}
+
+.score-lbl {
+  display: block;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  font-weight: 700;
+  color: var(--text-secondary);
+}
+
+.score-val {
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: var(--text-primary);
+}
+
+.certs-card-title {
+  font-size: 1.3rem;
+  font-weight: 800;
+  margin-bottom: 1.5rem;
+}
+
+.cert-rows-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.cert-row-item {
+  border-left: 3px solid var(--accent-neon);
+  padding-left: 1rem;
+}
+
+.cert-name {
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+.cert-meta {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
+@media (max-width: 850px) {
+  .edu-split-panel-layout { grid-template-columns: 1fr; }
+}
